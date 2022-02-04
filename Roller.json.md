@@ -40,7 +40,7 @@ document where you might find the answer to your problem.
 
 ## Frequently asked questions
 
-See [FAQ.md](https://github.com/ghiscoding/ws-conventional-version-roller#questions--answers).
+See [FAQ.md](https://github.com/ghiscoding/ws-conventional-version-roller#faq).
 
 ## Concepts
 
