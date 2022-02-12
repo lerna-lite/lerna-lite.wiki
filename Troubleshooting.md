@@ -10,9 +10,9 @@ If you want to troubleshoot the actual code of the library, you could do it via 
 1. start the script by passing `--inspect-brk` (the `brk` is to break on first line before attaching)
 ```bash
 # roll a version
-node --inspect-brk ./node_modules/@lerna-lite/cli/dist/index.js --roll-version 
+node --inspect-brk ./node_modules/@lerna-lite/cli/dist/cli.js version 
 # or roll a publish
-node --inspect-brk ./node_modules/@lerna-lite/cli/dist/index.js --roll-publish
+node --inspect-brk ./node_modules/@lerna-lite/cli/dist/cli.js publish
 ```
 2. attach to the NodeJS port (add the following config to your VSCode `launch.json`)
 ```json
