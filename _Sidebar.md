@@ -1,2 +1,2 @@
-- [Roller.json](/ghiscoding/ws-conventional-version-roller/wiki/Roller.json)
-- [Troubleshooting](/ghiscoding/ws-conventional-version-roller/wiki/Troubleshooting)
+- [Lerna.json](/ghiscoding/lerna-lite/wiki/Lerna.json)
+- [Troubleshooting](/ghiscoding/lerna-lite/wiki/Troubleshooting)
