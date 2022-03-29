@@ -7,6 +7,6 @@ See below for a Version & Publish release, the demo will show the following
    - Prompt for OTP (when enabled)
 6. Create a new GitHub Release (when enabled)
 
-<a href="https://user-images.githubusercontent.com/643976/160027752-8341f4ed-a18e-4470-bdfe-62fca0f2f9d3.gif">
-  <img src="https://user-images.githubusercontent.com/643976/160027752-8341f4ed-a18e-4470-bdfe-62fca0f2f9d3.gif" />
+<a href="https://user-images.githubusercontent.com/643976/160523936-658e38c5-f707-49ff-a4d8-dbe7273e17da.gif">
+  <img src="https://user-images.githubusercontent.com/643976/160523936-658e38c5-f707-49ff-a4d8-dbe7273e17da.gif" />
 </a>
