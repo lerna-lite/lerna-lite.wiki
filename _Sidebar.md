@@ -1,2 +1,2 @@
-- [Lerna.json](/ghiscoding/lerna-lite/wiki/Lerna.json)
+- [Lerna.json](/ghiscoding/lerna-lite/wiki/lerna.json)
 - [Troubleshooting](/ghiscoding/lerna-lite/wiki/Troubleshooting)
