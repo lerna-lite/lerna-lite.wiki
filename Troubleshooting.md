@@ -39,10 +39,11 @@ add the following config to your VSCode `launch.json`
   "configurations": [
     {
       "name": "Launch Program",
-      "program": "${workspaceFolder}/node_modules/@lerna-lite/cli/dist/index.js",
+      "program": "${workspaceFolder}/node_modules/@lerna-lite/cli/dist/cli.js",
       "args": [
         "${relativeFile}",
-        "--run-version"
+        "--version",
+        "--git-dry-run"
       ],
       "console": "integratedTerminal",
       "request": "launch",
