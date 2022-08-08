@@ -63,7 +63,7 @@ It also has support for [scoped packages](https://docs.npmjs.com/misc/scope).
   "packages": ["packages/*"]
 }
 ```
-
+- `$schema`: [JSON Schema](https://json-schema.org/) to help the developer experience, users can see what properties are valid and a brief description of what they do (taken from the lerna command options documentation)
 - `version`: the current version of the repository.
 - `npmClient`: an option to specify a specific client to run commands with (this can also be specified on a per command basis). Change to `"yarn"` to run all commands with yarn. Defaults to "npm".
 - `npmClientArgs`: allows to provide extra arguments to your `npmClient`, 
