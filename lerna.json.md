@@ -65,7 +65,7 @@ It also has support for [scoped packages](https://docs.npmjs.com/misc/scope).
 ```
 - `$schema`: [JSON Schema](https://json-schema.org/) to help the developer experience, users can see what properties are valid and a brief description of what they do (taken from the lerna command options documentation)
 - `version`: the current version of the repository.
-- `npmClient`: an option to specify a specific client to run commands with (this can also be specified on a per command basis). Change to `"yarn"` to run all commands with yarn. Defaults to "npm".
+- `npmClient`: an option to specify a specific client to run commands with (this can also be specified on a per command basis). Change to `"pnpm"` or `"yarn"` to run all commands with configured client. Defaults to "npm".
 - `npmClientArgs`: allows to provide extra arguments to your `npmClient`, 
     - for example `"npmClientArgs": ["--production", "--no-optional"]["--production", "--no-optional"]`
 - `command.publish.ignoreChanges`: an array of globs that won't be included in `lerna changed/publish`. Use this to prevent publishing a new version unnecessarily for changes, such as fixing a `README.md` typo.
