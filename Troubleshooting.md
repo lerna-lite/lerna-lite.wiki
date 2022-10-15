@@ -1,5 +1,5 @@
 ### Troubleshooting Git
-If you have an issue with a Git command, you might want to first try the `--git-dry-run` (or `"gitDryRun": true` in the `lerna.json` config file) option, that will output all the Git commands in the shell (as info logs) without executing them. Another great, and possibly much more useful suggestion, is to search in the Lerna [issues](https://github.com/lerna/lerna/issues) because most of the code came originally from that library. If you still have problems and you wish to troubleshoot the actual code yourself then follow the steps shown below.
+If you have an issue with a Git command, you might want to first try the `--dry-run` (or `"dryRun": true` in the `lerna.json` config file) option, that will output all the Git commands in the shell (as info logs) without executing them. Another great, and possibly much more useful suggestion, is to search in the Lerna [issues](https://github.com/lerna/lerna/issues) because most of the code came originally from that library. If you still have problems and you wish to troubleshoot the actual code yourself then follow the steps shown below.
 
 ### Troubleshoot via Editor (like VSCode)
 If you want to troubleshoot the actual code of the library, you could do it via 1 of the following ways which I found so far.
@@ -44,7 +44,7 @@ add the following config to your VSCode `launch.json`
       "args": [
         "${relativeFile}",
         "--version",
-        "--git-dry-run"
+        "--dry-run"
       ],
       "console": "integratedTerminal",
       "request": "launch",
