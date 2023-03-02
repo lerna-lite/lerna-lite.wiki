@@ -60,7 +60,8 @@ It also has support for [scoped packages](https://docs.npmjs.com/misc/scope).
       "registry": "https://npm.pkg.github.com"
     }
   },
-  "packages": ["packages/*"]
+  "packages": ["packages/*"],
+  "useWorkspaces": false,
 }
 ```
 - `$schema`: [JSON Schema](https://json-schema.org/) to help the developer experience, users can see what properties are valid and a brief description of what they do (taken from the lerna command options documentation)
@@ -73,8 +74,9 @@ It also has support for [scoped packages](https://docs.npmjs.com/misc/scope).
 - `command.publish.registry`: use it to set a custom registry url to publish to instead of
   npmjs.org, you must already be authenticated if required.
 - `packages`: Array of globs to use as package locations.
+- `useWorkspaces`: when this option is enabled, it will get the package locations from the `workspaces` property from the project root `package.json` instead of the default `packages` from `lerna.json`. This option should only be used with Yarn or the new [NPM Workspaces](https://docs.npmjs.com/cli/v7/using-npm/workspaces#defining-workspaces)
 
-The packages config in `lerna.json` is a list of globs that match directories containing a `package.json`, which is how the lib recognizes "leaf" packages (vs the "root" `package.json`, which is intended to manage the dev dependencies and scripts for the entire repo).
+The `packages` config in `lerna.json` (or `workspaces` when `useWorkspaces` is enabled) is a list of globs that match directories containing a `package.json`, which is how the lib recognizes "leaf" packages (vs the "root" `package.json`, which is intended to manage the dev dependencies and scripts for the entire repo).
 
 By default, the lib initializes the packages list as `["packages/*"]`, but you can also use another directory such as `["modules/*"]`, or `["package1", "package2"]`. The globs defined are relative to the directory that `lerna.json` lives in, which is usually the repository root. The only restriction is that you can't directly nest package locations, but this is a restriction shared by "normal" npm packages as well.
 
