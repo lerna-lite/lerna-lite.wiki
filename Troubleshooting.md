@@ -6,8 +6,8 @@ If you want to troubleshoot the actual code of the library, you could do it via 
 
 **Note:** if you find a better way of troubleshooting/debugging then please let me know (you could open a new Discussion)
 
-##### by Attaching to NodeJS Port
-1. start the script by passing `--inspect-brk` (the `brk` is to break on first line before attaching)
+#### 1. by Attaching to NodeJS Port
+a. start the script by passing `--inspect-brk` (the `brk` is to break on first line before attaching)
 ```bash
 # roll a new version
 node --inspect-brk ./node_modules/@lerna-lite/cli/dist/cli.js version 
@@ -15,7 +15,7 @@ node --inspect-brk ./node_modules/@lerna-lite/cli/dist/cli.js version
 # or publish a new version
 node --inspect-brk ./node_modules/@lerna-lite/cli/dist/cli.js publish
 ```
-2. attach to the NodeJS port (add the following config to your VSCode `launch.json`)
+b. attach to the NodeJS port (add the following config to your VSCode `launch.json`)
 ```json
 {
   "version": "0.2.0",
@@ -32,7 +32,7 @@ node --inspect-brk ./node_modules/@lerna-lite/cli/dist/cli.js publish
   ]
 }
 ```
-##### via Launch Program
+#### 2. via Launch Program
 add the following config to your VSCode `launch.json`
 ```json
 {
