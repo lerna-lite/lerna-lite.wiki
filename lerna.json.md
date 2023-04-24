@@ -52,6 +52,7 @@ It also has support for [scoped packages](https://docs.npmjs.com/misc/scope).
 
 ```json
 {
+  "$schema": "node_modules/@lerna-lite/cli/schemas/lerna-schema.json",
   "version": "1.1.3",
   "command": {
     "publish": {
