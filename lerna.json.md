@@ -11,6 +11,8 @@ workspace-repo/
   lerna.json
 ```
 
+**Note** We support 3 file extension types (`.json`, `.jsonc` and `.json5`) for Lerna's config, the last 2 can accept comments but only `.json` and `.jsonc` support [JSON Schema](https://json-schema.org/) with intellisense in most code editors (like VSCode), so you could in theory add comments to all 3 but `.jsonc` or `.json5` are still preferred to add comments. 
+
 ## How It Works
 
 Lerna-Lite allows you to manage your project using one of two modes: Fixed or Independent.
