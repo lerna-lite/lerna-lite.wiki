@@ -1,4 +1,4 @@
-- [[Global Options]]
+- [Global Options](https://github.com/lerna-lite/lerna-lite/wiki/Lerna-Global-Options)
 - [`lerna.json` config](/ghiscoding/lerna-lite/wiki/lerna.json)
 - [[See it in action]]
 - [[Troubleshooting]]
