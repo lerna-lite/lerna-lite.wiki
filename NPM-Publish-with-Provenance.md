@@ -14,7 +14,8 @@ registry-url=https://registry.npmjs.org/
   }
 }
 ```
-3. add GitHub Action workflow
+3. add GitHub Action workflow. 
+Note: in our use case we use OTP (preferred), so we've split Version & Publish to avoid OTP becoming invalid once we reached the Publish command. If you're not using OTP then you could refactor the code and call Version & Publish in 1 command.
 ```yml
 # publish-npm-beta.yml
 name: 🏷️ Publish NPM Beta
