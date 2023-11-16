@@ -1,5 +1,5 @@
 - [[Global Options]]
-- [[`lerna.json` config]]
+- [`lerna.json` config](/ghiscoding/lerna-lite/wiki/lerna.json)
 - [[See it in action]]
 - [[Troubleshooting]]
 - [[NPM Publish with Provenance]]
