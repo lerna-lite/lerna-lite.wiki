@@ -1,4 +1,4 @@
-You can publish on NPM with `provenance` (read this GitHub [blog](https://github.blog/2023-04-19-introducing-npm-package-provenance/) for more info), below is the config that we use within Lerna-Lite with this feature enabled and in our case we also use OTP (One Time Password). 
+You can publish on NPM with `provenance` (read this GitHub [blog](https://github.blog/2023-04-19-introducing-npm-package-provenance/) for more info), below is the config that we use within Lerna-Lite with this feature enabled and in our case we also use OTP (One Time Password). I'm sure there are many more ways to configure this feature and below is 1 way of doing it which is what we use to publish Lerna-Lite with provenance on NPM.
 
 1. add `provenance` to `.npmrc` file
 ```js
