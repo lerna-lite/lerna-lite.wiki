@@ -81,6 +81,7 @@ jobs:
           pnpm whoami
           pnpm run ci:version:beta
 
+      # when you have OTP (One Time Password) enabled in NPM
       - name: OTP
         uses: step-security/wait-for-secrets@v1
         id: wait-for-secrets
