@@ -2,7 +2,7 @@
 I would suggest you read this GitHub blog post
 [Introducing npm package provenance](https://github.blog/2023-04-19-introducing-npm-package-provenance)
 
-#### Configuration
+### Configuration
 Below is the config that we use within Lerna-Lite to publish on NPM with this feature enabled. Also note that in our case we also use OTP (One Time Password) and it was important to make it work with OTP as well. I'm sure there are many different ways to configure this feature and below is 1 way that we got it work to publish Lerna-Lite with provenance on NPM.
 
 1. add `provenance` to `.npmrc` file
@@ -105,7 +105,7 @@ jobs:
           pnpm run ci:publish:beta --otp ${{ steps.wait-for-secrets.outputs.OTP }}
 ```
 
-#### Preview (print screens)
+### Preview (print screens)
 Below are print screens of what you expect to see in your NPM package detail after publishing with `--provenance`
 
 ![image](https://github.com/lerna-lite/lerna-lite/assets/643976/3aa90fa4-deb2-4250-a8e3-6b05d5e353b8)
