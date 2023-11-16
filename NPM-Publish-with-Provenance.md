@@ -106,7 +106,7 @@ jobs:
 ```
 
 ### Preview (print screens)
-Below are print screens of what you expect to see in your NPM package detail after publishing with `--provenance`
+Below are print screens of what you should expect to see in your NPM package details after publishing with `--provenance`
 
 ![image](https://github.com/lerna-lite/lerna-lite/assets/643976/3aa90fa4-deb2-4250-a8e3-6b05d5e353b8)
 
