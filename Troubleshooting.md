@@ -2,9 +2,7 @@
 If you have an issue with a Git command, you might want to first try the `--dry-run` (or `"dryRun": true` in the `lerna.json` config file) option, that will output all the Git commands in the shell (as info logs) without executing them. Another great, and possibly much more useful suggestion, is to search in the Lerna [issues](https://github.com/lerna/lerna/issues) because most of the code came originally from that library. If you still have problems and you wish to troubleshoot the actual code yourself then follow the steps shown below.
 
 ### Troubleshoot via Editor (like VSCode)
-If you want to troubleshoot the actual code of the library, you could do it via 1 of the following ways which I found so far.
-
-**Note:** if you find a better way of troubleshooting/debugging then please let me know (you could open a new Discussion)
+If you want to troubleshoot the actual code of the library, you could do it via 1 of the following 2 ways that I found so far.
 
 #### 1. by Attaching to NodeJS Port
 a. start the script by passing `--inspect-brk` (the `brk` is to break on first line before attaching)
