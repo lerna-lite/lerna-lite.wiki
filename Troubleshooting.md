@@ -8,53 +8,54 @@ If you want to troubleshoot the actual code of the library, you could do it via 
 
 #### 1. by Attaching to NodeJS Port
 a. start the script by passing `--inspect-brk` (the `brk` is to break on first line before attaching)
-```bash
-# roll a new version
-node --inspect-brk ./node_modules/@lerna-lite/cli/dist/cli.js version 
 
-# or publish a new version
-node --inspect-brk ./node_modules/@lerna-lite/cli/dist/cli.js publish
+```bash
+# debug lerna version
+"debug:lerna": "node --inspect-brk ./node_modules/@lerna-lite/cli/dist/cli.js version"
 ```
+
 b. attach to the NodeJS port (add the following config to your VSCode `launch.json`)
+
 ```json
 {
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Attach",
-      "port": 9229,
+      "type": "node",
       "request": "attach",
-      "skipFiles": [
-        "<node_internals>/**"
-      ],
-      "type": "pwa-node"
+      "name": "Attach to Lerna CLI",
+      "port": 9229,
+      "restart": true,
+      "timeout": 10000,
+      "localRoot": "${workspaceFolder}/node_modules/@lerna-lite/cli/dist"
     }
   ]
 }
 ```
-#### 2. via Launch Program
-add the following config to your VSCode `launch.json`
+
+#### 2. via Launch Program (debugging Lerna JS files directly)
+
+add the following config to your VSCode `launch.json` and open any of the Lerna-Lite files located in `node_modules/@lerna-lite/` folders that you wish to troubleshoot and finally add any necessary breakpoints
+
 ```json
 {
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Launch Program",
-      "program": "${workspaceFolder}/node_modules/@lerna-lite/cli/dist/cli.js",
-      "args": [
-        "${relativeFile}",
-        "--version",
-        "--dry-run"
-      ],
-      "console": "integratedTerminal",
+      "type": "node",
       "request": "launch",
-      "skipFiles": [
-        "<node_internals>/**"
+      "name": "Debug Lerna CLI",
+      "program": "${workspaceFolder}/node_modules/@lerna-lite/cli/dist/cli.js",
+      "outFiles": ["${workspaceFolder}/node_modules/@lerna-lite/cli/dist/**/*.js"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "stopOnEntry": false,
+      "args": [
+        "version",
+        "--dry-run",
+        "--yes"
       ],
-      "type": "pwa-node",
-      "protocol": "inspector",
-      "stopOnEntry": true,
-      "internalConsoleOptions": "openOnSessionStart"
+      "runtimeArgs": ["--inspect-brk"]
     }
   ]
 }
