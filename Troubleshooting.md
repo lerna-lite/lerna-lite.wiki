@@ -9,7 +9,7 @@ a. start the script by passing `--inspect-brk` (the `brk` is to break on first l
 
 ```bash
 # debug lerna version
-"debug:lerna": "node --inspect-brk ./node_modules/@lerna-lite/cli/dist/cli.js version"
+"debug:lerna": "node --inspect-brk ./node_modules/@lerna-lite/cli/dist/cli.js version --dry-run"
 ```
 
 b. attach to the NodeJS port (add the following config to your VSCode `launch.json`)
