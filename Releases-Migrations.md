@@ -1,0 +1,45 @@
+# all Major Releases Migrations
+
+## from v3.x to v4.x
+
+### New Requirements
+
+- drop support for Node 18 which will be EOL in April, we now require Node **`^20.17.0 || >=22.9.0`**
+
+### Details
+
+Here are the main changes:
+1. upgrade of all conventional-changelog dependencies to their latest major versions, that shouldn't impact you **unless** you are using `conventional-changelog-conventionalcommits` and if you are, then make sure to use v8.0 because older versions will probably fail.
+2. Canary Releases a had long standing issue because it was implemented with `+{SHA}` and the NPM team at some point started discarding any chars past a `+` symbol, making these Lerna releases pretty much useless, so we now switched to using `.{SHA}` and this should make the Canary Releases much more usable
+3. NodeJS requirement got bumped to `^20.17.0 || >=22.9.0` and you might wonder, why the big jump? Well, you should ask the question to the NPM team since all their latest packages (i.e. `@npmcli/arborist`, `npm-packlist`, ...) got bumped to that new Node requirement and I'm just keeping up with them...
+
+---
+
+## from v2.x to v3.x
+
+### New Requirements
+
+- drop support for Node 16 which is EOL,  **Node >=18.0.0** is now required 
+- the `lerna run --use-nx` was deprecated in 2.0 and is now removed
+- the `lerna version` option `--skip-bump-only-release` (singular) was renamed to `--skip-bump-only-releases` (plural) to better represent the command which is only useful in `independent` mode
+
+### Quick Info
+I decided to remove `lerna run --use-nx` option in order to keep Lerna-Lite as light as possible and to remove any Nx related code from the project. If you wish to use Nx and Lerna together, then I strongly suggest that you use the original Lerna since it is supported by the same team and the latest version of Lerna also has a hard dependency on Nx. 
+
+I also want to reiterate that I am now publishing Lerna-Lite on npm with `--provenance`, which Lerna-Lite supports, via GitHub Action (read this [GitHub blog](https://github.blog/2023-04-19-introducing-npm-package-provenance/) for more info).
+
+---
+
+## from v1.x to v2.x
+
+### New Requirements
+
+- **Node >=16.15.0** and **NPM >=8.5.0** are now required 
+- The `version` and `publish` commands **are now optional**, like all other Lerna-Lite commands
+  - see migration below
+
+### Instructions
+- Lerna `version` & `publish` commands are now optional
+  - you need to install them separately to use them `npm i @lerna-lite/version -D` or `npm i @lerna-lite/publish -D`
+- `--git-dry-run` option was renamed to `--dry-run` 
+
