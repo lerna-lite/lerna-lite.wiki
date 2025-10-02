@@ -4,7 +4,7 @@
 
 ### New Requirements
 
-- drop support for Node 18 which will be EOL in April, we now require Node **`^20.17.0 || >=22.9.0`**
+- drop support for Node 18 which is now EOL, now requiring Node **`^20.17.0 || >=22.9.0`**
 
 ### Details
 
