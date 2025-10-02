@@ -23,10 +23,8 @@ Here are the main changes:
 - the `lerna run --use-nx` was deprecated in 2.0 and is now removed
 - the `lerna version` option `--skip-bump-only-release` (singular) was renamed to `--skip-bump-only-releases` (plural) to better represent the command which is only useful in `independent` mode
 
-### Quick Info
+### Details
 I decided to remove `lerna run --use-nx` option in order to keep Lerna-Lite as light as possible and to remove any Nx related code from the project. If you wish to use Nx and Lerna together, then I strongly suggest that you use the original Lerna since it is supported by the same team and the latest version of Lerna also has a hard dependency on Nx. 
-
-I also want to reiterate that I am now publishing Lerna-Lite on npm with `--provenance`, which Lerna-Lite supports, via GitHub Action (read this [GitHub blog](https://github.blog/2023-04-19-introducing-npm-package-provenance/) for more info).
 
 ---
 
@@ -42,4 +40,3 @@ I also want to reiterate that I am now publishing Lerna-Lite on npm with `--prov
 - Lerna `version` & `publish` commands are now optional
   - you need to install them separately to use them `npm i @lerna-lite/version -D` or `npm i @lerna-lite/publish -D`
 - `--git-dry-run` option was renamed to `--dry-run` 
-
