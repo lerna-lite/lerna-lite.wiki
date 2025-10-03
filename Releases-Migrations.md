@@ -1,5 +1,5 @@
 
-## Migrate to v4.x
+## Migrate to v4.x (see [v4.0.0](https://github.com/lerna-lite/lerna-lite/releases/tag/v4.0.0))
 
 ### New Requirements
 
@@ -14,7 +14,7 @@ Here are the main changes:
 
 ---
 
-## Migrate to v3.x
+## Migrate to v3.x (see [v3.0.0](https://github.com/lerna-lite/lerna-lite/releases/tag/v3.0.0))
 
 ### New Requirements
 
@@ -27,7 +27,7 @@ I decided to remove `lerna run --use-nx` option in order to keep Lerna-Lite as l
 
 ---
 
-## Migrate to v2.x
+## Migrate to v2.x (see [v2.0.0](https://github.com/lerna-lite/lerna-lite/releases/tag/v2.0.0))
 
 ### New Requirements
 
