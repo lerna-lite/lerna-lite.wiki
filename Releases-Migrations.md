@@ -3,7 +3,7 @@
 
 ### New Requirements
 
-- drop support for Node 18 which is now EOL, now requiring Node **`^20.17.0 || >=22.9.0`**
+- Node **`^20.17.0 || >=22.9.0`** is now required
 
 ### Details
 
@@ -18,7 +18,7 @@ Here are the main changes:
 
 ### New Requirements
 
-- drop support for Node 16 which is EOL,  **Node >=18.0.0** is now required 
+- **Node >=18.0.0** is now required 
 - the `lerna run --use-nx` was deprecated in 2.0 and is now removed
 - the `lerna version` option `--skip-bump-only-release` (singular) was renamed to `--skip-bump-only-releases` (plural) to better represent the command which is only useful in `independent` mode
 
