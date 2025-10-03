@@ -1,6 +1,6 @@
 # all Major Releases Migrations
 
-## from v3.x to v4.x
+## Migration to v4.x
 
 ### New Requirements
 
@@ -15,7 +15,7 @@ Here are the main changes:
 
 ---
 
-## from v2.x to v3.x
+## Migration to v3.x
 
 ### New Requirements
 
@@ -28,7 +28,7 @@ I decided to remove `lerna run --use-nx` option in order to keep Lerna-Lite as l
 
 ---
 
-## from v1.x to v2.x
+## Migration to v2.x
 
 ### New Requirements
 
