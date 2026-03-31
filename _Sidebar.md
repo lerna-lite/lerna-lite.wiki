@@ -3,4 +3,4 @@
 - [See it in action](/ghiscoding/lerna-lite/wiki/Release-Demo)
 - [[Troubleshooting]]
 - [[NPM Publish with Provenance]]
-- [[Releases Migrations]]
+- [[all Release Migrations]]
