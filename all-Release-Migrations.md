@@ -4,9 +4,8 @@
 
 - Node **`^22.17.0 || >=24.0.0`** is now required
 
-#### Details
+#### Changes
 
-Here are the main changes:
 1. removed the Conventional Changelog legacy API that allowed reading config from external file (it was deprecated years ago). It is now accepting only configuration through `lerna.json` file (when using custom `changelogPreset`).
    - for users of [Commitlint](https://github.com/conventional-changelog/commitlint), please make sure to update to their latest version to avoid problems
 2. last year `lerna publish --remove-package-fields` option was renamed and its old name deprecated, it is now officially removed. So, only the new option name is valid, hence make sure to use 
@@ -38,7 +37,7 @@ Here are the main changes:
 - the `lerna run --use-nx` was deprecated in 2.0 and is now removed
 - the `lerna version` option `--skip-bump-only-release` (singular) was renamed to `--skip-bump-only-releases` (plural) to better represent the command which is only useful in `independent` mode
 
-#### Details
+#### Changes
 I decided to remove `lerna run --use-nx` option in order to keep Lerna-Lite as light as possible and to remove any Nx related code from the project. If you wish to use Nx and Lerna together, then I strongly suggest that you use the original Lerna since it is supported by the same team and the latest version of Lerna also has a hard dependency on Nx. 
 
 ---
@@ -51,7 +50,7 @@ I decided to remove `lerna run --use-nx` option in order to keep Lerna-Lite as l
 - The `version` and `publish` commands **are now optional**, like all other Lerna-Lite commands
   - see migration below
 
-#### Instructions
+#### Changes
 - Lerna `version` & `publish` commands are now optional
   - you need to install them separately to use them `npm i @lerna-lite/version -D` or `npm i @lerna-lite/publish -D`
 - `--git-dry-run` option was renamed to `--dry-run` 
