@@ -1,3 +1,17 @@
+## Migrate to v5.x (see [v4.0.0](https://github.com/lerna-lite/lerna-lite/releases/tag/v5.0.0)) (2026-04-02)
+
+### New Requirements
+
+- Node **`^22.17.0 || >=24.0.0`** is now required
+
+### Details
+
+Here are the main changes:
+1. removed the Conventional Changelog legacy API to get custom configs. Now only accepting onfiguration through `lerna.json` file (when using custom `changelogPreset`).
+   - if you are using [Commitlint](https://github.com/conventional-changelog/commitlint) then make sure to update to their latest version 
+2. NodeJS requirement is now `^22.17.0 || >=24.0.0` so that more native NodeJS code can be used (`import.meta.dirname` and `util.styleText()`)
+
+---
 
 ## Migrate to v4.x (see [v4.0.0](https://github.com/lerna-lite/lerna-lite/releases/tag/v4.0.0)) (2025-03-28)
 
