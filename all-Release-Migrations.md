@@ -7,7 +7,7 @@
 ### Details
 
 Here are the main changes:
-1. removed the Conventional Changelog legacy API to read config from external file (it was deprecated years ago). It is now accepting only configuration through `lerna.json` file (when using custom `changelogPreset`).
+1. removed the Conventional Changelog legacy API that allowed reading config from external file (it was deprecated years ago). It is now accepting only configuration through `lerna.json` file (when using custom `changelogPreset`).
    - for users of [Commitlint](https://github.com/conventional-changelog/commitlint), please make sure to update to their latest version to avoid problems
 2. last year `lerna publish --remove-package-fields` option was renamed and its old name deprecated, it is now officially removed. So, only the new option name is valid, hence make sure to use 
    - **[`--strip-package-keys`](https://github.com/lerna-lite/lerna-lite/tree/main/packages/publish#--strip-package-keys-keys)**
