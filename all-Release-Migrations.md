@@ -7,11 +7,11 @@
 ### Details
 
 Here are the main changes:
-1. removed the Conventional Changelog legacy API to get custom configs. Now only accepting onfiguration through `lerna.json` file (when using custom `changelogPreset`).
-   - if you are using [Commitlint](https://github.com/conventional-changelog/commitlint) then make sure to update to their latest version
-2. last year `--remove-package-fields` was renamed and deprecated, it is now officially removed. So make sure to use the new option name 
+1. removed the Conventional Changelog legacy API to read config from external file (it was deprecated years ago). It is now accepting only configuration through `lerna.json` file (when using custom `changelogPreset`).
+   - for users of [Commitlint](https://github.com/conventional-changelog/commitlint), please make sure to update to their latest version to avoid problems
+2. last year `lerna publish --remove-package-fields` option was renamed and its old name deprecated, it is now officially removed. So, only the new option name is valid, hence make sure to use 
    - **[`--strip-package-keys`](https://github.com/lerna-lite/lerna-lite/tree/main/packages/publish#--strip-package-keys-keys)**
-3. NodeJS requirement is now `^22.17.0 || >=24.0.0` so that more native NodeJS code can be used (e.g. `import.meta.dirname` and `util.styleText()`)
+3. NodeJS requirement is now `^22.17.0 || >=24.0.0` which is allowing us to use even more native NodeJS code (e.g. `import.meta.dirname` and `util.styleText()`)
 
 ---
 
