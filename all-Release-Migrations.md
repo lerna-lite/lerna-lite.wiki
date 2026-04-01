@@ -1,4 +1,4 @@
-## Migrate to v5.x (see [v4.0.0](https://github.com/lerna-lite/lerna-lite/releases/tag/v5.0.0)) (2026-04-02)
+## Migrate to v5.x (see [v5.0.0](https://github.com/lerna-lite/lerna-lite/releases/tag/v5.0.0)) (2026-04-02)
 
 ### New Requirements
 
