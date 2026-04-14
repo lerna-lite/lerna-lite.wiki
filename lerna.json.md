@@ -52,6 +52,9 @@ It also has support for [scoped packages](https://docs.npmjs.com/misc/scope).
 
 ### `lerna.json`
 
+> [!NOTE]
+> as opposed to Lerna v7+, the `useWorkspace` is **not** enabled in Lerna-Lite and we still recommend to use either `useWorkspaces` for Yarn/NPM or use the default `packages` in `lerna.json` for pnpm users. The `useWorkspaces` has some drawback since some of the packages could be unrelated to the project releases (e.g.: "website", "examples") and for that use case, **defining `packages/*` in your `lerna.json` config is a better approach** (e.g. [Jest](https://github.com/facebook/jest) uses this approach).
+
 ```json
 {
   "$schema": "node_modules/@lerna-lite/cli/schemas/lerna-schema.json",
